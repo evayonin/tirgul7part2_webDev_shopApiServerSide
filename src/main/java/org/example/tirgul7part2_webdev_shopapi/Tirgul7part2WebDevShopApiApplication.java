@@ -3,6 +3,7 @@ package org.example.tirgul7part2_webdev_shopapi;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
+	// מצורפים צילומי מסך בתיקיית screenshots בmain על איך שאביה התקינה (ועם אפשרויות) את springboot לא מהטרמינל
 @SpringBootApplication // מבנה
 public class Tirgul7part2WebDevShopApiApplication { // מבנה
 

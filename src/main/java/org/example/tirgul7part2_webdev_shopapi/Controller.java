@@ -17,6 +17,7 @@ public class Controller {
         // ניצור תיקיית entity שהיא תכלול את כל הטבלאות שיהיו לנו בתכנית (גם בהמשך) - כל יישות.
         // אז בפנים יהיה את המחלקה של product.
 
+
         System.out.println("hello");
     }
 
